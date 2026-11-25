@@ -1,0 +1,12 @@
+.tag {
+padding: 0.5rem 1rem;
+justify-content: center;
+align-items: center;
+
+border-radius: 62.4375rem;
+background: var(--gray-400);
+}
+
+.tag:hover {
+  background: var(--gray-600);
+}

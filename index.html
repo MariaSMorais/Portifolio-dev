@@ -11,9 +11,46 @@
   <link rel="stylesheet" href="styles/index.css">
 </head>
 <body>
-  <div class="container grid">
-    <section id="hero"></section>
-    <section id="projects"></section>
+  <div class="container grid py-xxl">
+    <section id="hero">
+      <div class="intro">
+        <div class="avatar"></div>
+
+        <header class="py-xl">
+          <span></span>
+          <h1 class="py-sm"></h1>
+        </header>
+
+        <small class="py-md"></small>
+
+        <div class="tech-list flex gap-1 top-5">
+          <!-- <div class="tag gap-0.5 flex">
+            <img src="assets/icons/GitHub.svg" alt="GitHub icon">
+            <p>GitHub</p>
+          </div> -->
+        </div> 
+  
+        <a class="next-page" href="#projects">
+        </a>
+      </div>
+    </section>
+    <section id="projects">
+      <div class="featured-projects grid">
+
+          <div class="project-card">
+            <a href="https://www.google.com"  class="card flex gap-1.25">
+              <div class="card-image">
+                <img src="assets/images/Thumbnail_Project-01.png" alt="">
+              </div>
+  
+              <div class="card-content grid">
+                <h3>Travelgram</h3>
+                <small class="py-sm">Rede social onde as pessoas mostram os registros de suas viagens pelo mundo</small>
+              </div>
+            </a>
+          </div>
+      </div>
+    </section>
     <section id="services"></section>
     <section id="contact"></section>
   </div>

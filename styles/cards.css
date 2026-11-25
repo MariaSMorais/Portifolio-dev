@@ -1,0 +1,46 @@
+.featured-projects {
+  width: 65rem;
+  height: 36.5rem;
+  grid-auto-flow: column;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+
+  
+  & .project-card {
+    width: 20.625rem;
+    height: 17.25rem;
+    border-radius: 0.75rem;
+    border: 1.5px solid transparent;
+
+    & .card {
+      width: 100%;
+      align-items: center;
+      flex-direction: column;
+      
+      padding: .75rem;
+      border-radius: 0.75rem;
+     
+      background: var(--gray-400);
+      cursor: pointer;
+      
+      & .card-image {
+        width: 19.125rem;
+        height: 9.75rem;
+        
+        border-radius: 0.5rem;
+        background: linear-gradient(180deg,
+        var(--gray-100) 50%, 
+        var(--gray-300) 100%);
+      } 
+      
+      & .card-content {
+        padding-inline: .25rem;
+        padding-bottom: .5rem;
+      }
+    }
+  }
+}
+
+.project-card:hover {
+   border: 1.5px solid var(--gray-300);
+}
