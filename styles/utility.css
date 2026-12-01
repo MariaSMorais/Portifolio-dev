@@ -26,6 +26,10 @@
   gap: .5rem;
 }
 
+.py-xs {
+  padding-top: .25rem;
+}
+
 .py-sm {
   padding-top: .5rem;
 }
