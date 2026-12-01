@@ -45,7 +45,7 @@ h1, h2, h3 {
   color: var(--gray-100);
 }
 
-p {
+p, li {
   font: var(--text);
 }
 
@@ -53,7 +53,7 @@ span {
   font: var(--subtitle);
 }
 
-p, span {
+p, li, span {
   color: var(--gray-200);
 }
 
@@ -77,4 +77,8 @@ img {
 
 a {
   text-decoration: none;
+}
+
+ul[role=list] {
+  list-style: none;
 }
