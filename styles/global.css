@@ -29,6 +29,10 @@
 --text-sm: 400 0.875rem/140% var(--font-maven-pro);
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 h1 {
   font: var(--title-lg);
 }
@@ -69,6 +73,8 @@ body {
 .container {
   width: 100%;
   margin: auto;
+
+  overflow-y: hidden;
 }
 
 img {

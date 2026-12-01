@@ -2,5 +2,28 @@
   width: 100vw;
   min-height: 46.875rem;
   background: url(/assets/Background_Intro.png) no-repeat center / cover;
+
+  & .intro {
+    width: 100%;
+    justify-self: center;
+    justify-items: center;
+
+    & .avatar {
+      width: 7rem;
+      aspect-ratio: 1/1;
+    }
+  }
+
+  & header {
+    justify-items: center;
+  }
+
+  & small {
+    text-align: center;
+  }
+
+  & .next-icon {
+    margin-top: 10.88rem;
+  }
 }
 

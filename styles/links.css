@@ -6,11 +6,13 @@
     padding: 1.25rem;
     justify-content: center;
     align-items: center;
+    
     gap: 0.75rem;
-
     border: 1.5px solid transparent;
     border-radius: 0.5rem;
     background: var(--gray-400);
+
+    cursor: pointer;
 
     & > div {
       margin-right: auto;
