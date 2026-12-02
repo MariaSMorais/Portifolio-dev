@@ -5,17 +5,12 @@
 
   & .intro {
     width: 100%;
-    justify-self: center;
     justify-items: center;
 
     & .avatar {
       width: 7rem;
       aspect-ratio: 1/1;
     }
-  }
-
-  & header {
-    justify-items: center;
   }
 
   & small {

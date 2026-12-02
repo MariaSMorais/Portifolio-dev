@@ -70,13 +70,6 @@ body {
  background-color: var(--gray-500);
 }
 
-.container {
-  width: 100%;
-  margin: auto;
-
-  overflow-y: hidden;
-}
-
 img {
   width: 100%;
 }
@@ -87,4 +80,16 @@ a {
 
 ul[role=list] {
   list-style: none;
+}
+
+header {
+    justify-self: center;
+    justify-items: center;
+}
+
+.container {
+  width: 100%;
+  margin: auto;
+
+  overflow-y: hidden;
 }

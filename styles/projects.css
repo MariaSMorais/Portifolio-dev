@@ -1,13 +1,4 @@
 #projects {
   width: 100%;
-  min-height: 57.312rem;
-
-  & header {
-    justify-self: center;
-    justify-items: center;
-  }
-
-  & .featured-projects {
-    justify-self: center;
-  }
+  min-height: 50rem;
 }

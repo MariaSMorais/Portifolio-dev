@@ -57,3 +57,7 @@
 .red {
   color: var(--red);
 }
+
+.center {
+  justify-self: center;
+}

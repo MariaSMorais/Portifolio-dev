@@ -1,0 +1,19 @@
+#services {
+  width: 100%;
+  min-height: 30rem;
+  background-color: var(--gray-600);
+  padding-top: 5.5rem;
+
+  & .services-card {
+    width: 17.5rem;
+    padding: 1.25rem;
+    align-items: flex-start;
+
+    border-radius: 0.75rem;
+    border: 2px solid var(--gray-500);
+  }
+  
+  .services-card:hover {
+    border: 2px solid var(--gray-400);
+  }
+}
