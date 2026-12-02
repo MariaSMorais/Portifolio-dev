@@ -1,0 +1,7 @@
+footer {
+  width: 100vw;
+  min-height: 50rem;
+  background: url(../assets/images/Background_Contacts.png) no-repeat center / cover;
+
+  align-content: center;
+}

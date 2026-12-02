@@ -58,6 +58,14 @@
   color: var(--red);
 }
 
+.purple {
+  color: var(--purple);
+}
+
 .center {
   justify-self: center;
+}
+
+.items-center {
+  justify-items: center;
 }

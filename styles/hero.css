@@ -5,7 +5,6 @@
 
   & .intro {
     width: 100%;
-    justify-items: center;
 
     & .avatar {
       width: 7rem;
