@@ -1,3 +1,6 @@
+<img width="1920" height="1080" alt="Template github (1)" src="https://github.com/user-attachments/assets/96bdbd75-2a67-4edf-b1be-19ac06eb8369" />
+
+
 # Portfólio — Maria Morais
 
 Portfólio pessoal de **Maria Morais**, desenvolvedora Full Stack. O site apresenta minhas tecnologias, projetos em destaque, serviços e formas de contato.
