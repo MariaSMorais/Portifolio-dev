@@ -1,4 +1,79 @@
 #projects {
   width: 100%;
-  min-height: 50rem;
+  max-width: 72rem;
+  min-width: 0;
+  min-height: 55rem;
+  justify-self: center;
+
+  & ul {
+    overflow: visible;
+  }
+
+  & ul.featured-projects {
+    width: 100%;
+    max-width: 65rem;
+    min-width: 0;
+    height: auto;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+
+    & .project-card {
+      flex: 0 0 20.625rem;
+      scroll-snap-align: start;
+    }
+  }
+}
+
+  & .projects-carousel {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    width: 100%;
+    margin-top: 3.5rem;
+}
+
+  & .projects-arrow {
+    width: 2rem;
+    height: 3rem;
+    padding: 0;
+    border: 0;
+
+    align-items: center;
+    justify-content: center;
+    
+    background: transparent;
+    color: var(--gray-200);
+    
+    cursor: pointer;
+    transition: color 0.2s ease, transform 0.2s ease, opacity 0.2s ease;
+
+  &:hover:not(:disabled) {
+    color: var(--gray-100);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--purple);
+    outline-offset: 0.25rem;
+    border-radius: 0.25rem;
+  }
+
+  &:disabled {
+    cursor: default;
+    opacity: 0.4;
+  }
+}
+
+.projects-prev:hover:not(:disabled) {
+  transform: translateX(-0.2rem);
+}
+
+.projects-next:hover:not(:disabled) {
+  transform: translateX(0.2rem);
 }

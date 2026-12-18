@@ -9,6 +9,8 @@
 
     border-radius: 62.4375rem;
     background: var(--gray-400);
+    
+    cursor: default;
   }
 }
 

@@ -18,6 +18,43 @@
 
   & .next-icon {
     margin-top: 10.88rem;
+    animation: arrow-drop 5s ease-in-out infinite;
+  }
+}
+
+.name-highlight {
+  color: #000;
+  background: linear-gradient(90deg, #000 40%, #777 46%, #fff 50%, #777 54%, #000 60%);
+  background-size: 250% 100%;
+  background-position: 100% 0;
+  
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  animation: name-shine 4s ease-in-out infinite;
+}
+
+@keyframes arrow-drop {
+  0%, 50%, 100% {
+    transform: translateY(0);
+  }
+
+  20%, 30% {
+    transform: translateY(3rem);
+  }
+}
+
+@keyframes name-shine {
+  to {
+    background-position: 0 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #hero .next-icon,
+  .name-highlight {
+    animation: none;
   }
 }
 

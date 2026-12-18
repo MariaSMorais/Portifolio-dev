@@ -17,3 +17,9 @@
     border: 2px solid var(--gray-400);
   }
 }
+
+@media (max-width: 55.5rem) {
+  #services ul {
+    justify-self: start;
+  }
+}
